@@ -1,0 +1,64 @@
+body{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 200px;
+}
+.sun{
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    left:40%;
+    color: white;
+    border: 2px solid red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:linear-gradient(to right,red,yellow);
+    border-radius: 50%;
+}
+.earth{
+    width: 500px;
+    height: 500px;
+    border: 2px solid  white;
+    position: relative;
+    left: 30%;
+    border-radius: 50%;
+    animation-name: move;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    margin-left: -150px;
+}
+.moon{
+    width: 700px;
+    height: 700px;
+    border: 2px solid  white;
+    border-radius: 50%;
+    position: relative;
+    right: 10%;
+    animation-name: move;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    margin-right: 120px;
+    animation-direction:reverse;
+}
+img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+@keyframes move {
+    0%{
+        transform: rotate(0deg);
+    }
+    50%{
+        transform: rotate(180deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+    
+}
